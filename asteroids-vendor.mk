@@ -1218,6 +1218,7 @@ PRODUCT_PACKAGES += \
     libqtikeymint \
     librcc \
     librcmask \
+    librender_lib \
     libril-db \
     libril-legacy \
     libril-qc-ltedirectdisc \
@@ -1250,6 +1251,7 @@ PRODUCT_PACKAGES += \
     libspl \
     libssc_default_listener \
     libssd \
+    libstmobile_effect \
     libstreamparser \
     libstreamprocessor \
     libsubsystem_control \
