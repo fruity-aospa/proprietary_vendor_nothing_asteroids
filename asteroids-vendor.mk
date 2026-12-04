@@ -72,6 +72,29 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/asteroids/proprietary/vendor/etc/camera/decision_pro.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/decision_pro.json \
     vendor/nothing/asteroids/proprietary/vendor/etc/camera/facedetect/VegaDetect.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/facedetect/VegaDetect.model \
     vendor/nothing/asteroids/proprietary/vendor/etc/camera/facesr.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/facesr.model \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/config.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/content.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/effect_content.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/filter.png \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/filter_effect3.fs \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/filter_effect3.vs \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/amber/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/amber/params.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/config.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/content.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/effect_content.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/filter.png \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/filter_effect3.fs \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/filter_effect3.vs \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/analog/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/analog/params.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/config.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/content.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/effect_content.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/filter.png \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/filter_effect3.fs \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/filter_effect3.vs \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/chrome/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/chrome/params.json \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/disco/disco-lut.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/disco/disco-lut.png \
+    vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/disco/disco.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/disco/disco.png \
     vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/aifeiertieta/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/config.json \
     vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/aifeiertieta/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/content.json \
     vendor/nothing/asteroids/proprietary/vendor/etc/camera/filter/aifeiertieta/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/effect_content.json \
@@ -800,6 +823,9 @@ PRODUCT_PACKAGES += \
     com.nothing.node.darkvision \
     com.nothing.node.dmp \
     com.nothing.node.filter \
+    com.nothing.node.filtereditor \
+    com.qti.node.swpnc \
+    libmmcamera_pnc \
     com.nothing.node.frmselect \
     com.nothing.node.frt \
     com.nothing.node.jpeg \
@@ -1222,7 +1248,6 @@ PRODUCT_PACKAGES += \
     libqtikeymint \
     librcc \
     librcmask \
-    librender_lib \
     libril-db \
     libril-legacy \
     libril-qc-ltedirectdisc \
@@ -1255,7 +1280,6 @@ PRODUCT_PACKAGES += \
     libspl \
     libssc_default_listener \
     libssd \
-    libstmobile_effect \
     libstreamparser \
     libstreamprocessor \
     libsubsystem_control \
