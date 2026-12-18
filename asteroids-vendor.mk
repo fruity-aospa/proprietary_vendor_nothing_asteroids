@@ -13,6 +13,46 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/asteroids/proprietary/product/etc/permissions/com.verizon.services.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.verizon.services.xml \
     vendor/nothing/asteroids/proprietary/product/etc/permissions/features-verizon.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/features-verizon.xml \
     vendor/nothing/asteroids/proprietary/product/etc/sysconfig/felica-allowlist.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/felica-allowlist.xml \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/01_oi.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/01_oi.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/02_swanny.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/02_swanny.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/03_doub.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/03_doub.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/04_hum.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/04_hum.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/05_flap.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/05_flap.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/06_sharp.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/06_sharp.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/07_cuckoo.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/07_cuckoo.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/08_rude.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/08_rude.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/09_croak.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/09_croak.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/10_lonba.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/10_lonba.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/11_bulb_one.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/11_bulb_one.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/12_guiro.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/12_guiro.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/13_beak.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/13_beak.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/14_nope.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/14_nope.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/15_zip.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/15_zip.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/16_gargle.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/16_gargle.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/17_cough.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/17_cough.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/18_pep.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/18_pep.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/19_woo.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/19_woo.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/notifications/20_yeh.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/notifications/20_yeh.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/01_crossing.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/01_crossing.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/02_ripple.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/02_ripple.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/03_pulse.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/03_pulse.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/04_wings.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/04_wings.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/05_dolphin.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/05_dolphin.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/06_anna.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/06_anna.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/07_sticks.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/07_sticks.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/08_wizard.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/08_wizard.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/09_hammer.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/09_hammer.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/10_clwb.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/10_clwb.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/11_pneumatic.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/11_pneumatic.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/12_abra.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/12_abra.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/13_plot.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/13_plot.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/14_beetle.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/14_beetle.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/15_squirrels.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/15_squirrels.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/16_radiate.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/16_radiate.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/17_tennis.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/17_tennis.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/18_coded.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/18_coded.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/19_woo_yeh.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/19_woo_yeh.ogg \
+    vendor/nothing/asteroids/proprietary/product/media/audio/ringtones/20_latency.ogg:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/20_latency.ogg \
     vendor/nothing/asteroids/proprietary/recovery/root/vendor/firmware/focaltech_ts_fw_boe.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_boe.bin \
     vendor/nothing/asteroids/proprietary/recovery/root/vendor/firmware/focaltech_ts_fw_vxn.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_vxn.bin \
     vendor/nothing/asteroids/proprietary/system_ext/etc/init/sltntc.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/sltntc.rc \
