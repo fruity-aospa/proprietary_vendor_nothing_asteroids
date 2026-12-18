@@ -3076,6 +3076,42 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "com.qti.node.swpnc",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/camera/components/com.qti.node.swpnc.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.1",
+                "libcamera_metadata",
+                "libcamximageformatutils",
+                "libcamxcommonutils",
+                "libchilog",
+                "libcom.qti.chinodeutils",
+                "libcutils",
+                "liblog",
+                "libsync",
+                "libcamxswispiqmodule",
+                "libz",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "camera/components",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "com.qti.node.swpreprocess",
     owner: "nothing",
     strip: {
@@ -4422,89 +4458,6 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     check_elf_files: false,
     relative_install_path: "camera/node",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmmcamera_pnc",
-    owner: "nothing",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libmmcamera_pnc.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libsync",
-                "libcommonchiutils",
-                "android.hardware.graphics.common@1.1",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamera_metadata",
-                "libcamxcommonutils",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "libutils",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "libgralloc.qti",
-                "libgralloctypes",
-                "vendor.qti.hardware.display.allocator@4.0",
-                "vendor.qti.hardware.display.mapper@4.0",
-                "vendor.qti.hardware.display.mapperextensions@1.1",
-                "android.hardware.graphics.allocator-V1-ndk",
-                "libcdsprpc",
-                "libOpenCL",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.node.swpnc",
-    owner: "nothing",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/components/com.qti.node.swpnc.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.1",
-                "libcamera_metadata",
-                "libcamximageformatutils",
-                "libcamxcommonutils",
-                "libchilog",
-                "libcom.qti.chinodeutils",
-                "libcutils",
-                "liblog",
-                "libsync",
-                "libcamxswispiqmodule",
-                "libz",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera/components",
     prefer: true,
     soc_specific: true,
 }
@@ -14761,6 +14714,53 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmmcamera_pnc",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmmcamera_pnc.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libsync",
+                "libcommonchiutils",
+                "android.hardware.graphics.common@1.1",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "libcamera_metadata",
+                "libcamxcommonutils",
+                "libcamxsettingsmanager",
+                "libqti_vndfwk_detect",
+                "libutils",
+                "android.hardware.graphics.allocator@4.0",
+                "android.hardware.graphics.mapper@4.0",
+                "libgralloc.qti",
+                "libgralloctypes",
+                "vendor.qti.hardware.display.allocator@4.0",
+                "vendor.qti.hardware.display.mapper@4.0",
+                "vendor.qti.hardware.display.mapperextensions@1.1",
+                "android.hardware.graphics.allocator-V1-ndk",
+                "libcdsprpc",
+                "libOpenCL",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmmosal_vendor",
     owner: "nothing",
     strip: {
@@ -15951,8 +15951,8 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libm",
-                "libc",
                 "libdl",
+                "libc",
             ],
         },
     },
@@ -25520,7 +25520,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "cnd",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -25550,6 +25549,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -25592,7 +25592,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "diag-router",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -25616,6 +25615,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -25653,7 +25653,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "dpmQmiMgr",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -25680,6 +25679,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -26340,7 +26340,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.limits@1.2-service",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -26365,6 +26364,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -26560,7 +26560,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "ims_rtp_daemon",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -26594,6 +26593,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -26604,7 +26604,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "imsdaemon",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -26627,6 +26626,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -26643,9 +26643,9 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.kernel.post_boot-memory",
+    name: "init.kernel.post_boot-asteroids_memory",
     owner: "nothing",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-memory.sh",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-asteroids_memory.sh",
     filename: "init.kernel.post_boot-asteroids_memory.sh",
     soc_specific: true,
 }
@@ -27162,7 +27162,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "qcc-vendor",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -27197,6 +27196,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -27915,7 +27915,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.dpmd",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -27938,6 +27937,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -28016,7 +28016,6 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "wifidisplayhalservice",
     owner: "nothing",
-    check_elf_files: false,
     target: {
         android_arm64: {
             srcs: [
@@ -28038,6 +28037,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },

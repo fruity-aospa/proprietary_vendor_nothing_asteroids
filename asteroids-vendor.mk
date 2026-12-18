@@ -654,6 +654,7 @@ PRODUCT_PACKAGES += \
     com.qti.node.swmfnr \
     com.qti.node.swmlremosaic \
     com.qti.node.swpdpc \
+    com.qti.node.swpnc \
     com.qti.node.swpreprocess \
     com.qti.node.swregistration \
     com.qti.node.swvrt \
@@ -697,8 +698,6 @@ PRODUCT_PACKAGES += \
     com.nothing.node.dmp \
     com.nothing.node.filter \
     com.nothing.node.filtereditor \
-    com.qti.node.swpnc \
-    libmmcamera_pnc \
     com.nothing.node.frmselect \
     com.nothing.node.frt \
     com.nothing.node.jpeg \
@@ -1007,6 +1006,7 @@ PRODUCT_PACKAGES += \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
+    libmmcamera_pnc \
     libmmosal_vendor \
     libmmrtpdecoder_vendor \
     libmmrtpencoder_vendor \
@@ -1457,7 +1457,7 @@ PRODUCT_PACKAGES += \
     ims_rtp_daemon \
     imsdaemon \
     init.kernel.early_boot-memory \
-    init.kernel.post_boot-memory \
+    init.kernel.post_boot-asteroids_memory \
     init.kernel.post_boot-volcano \
     init.kernel.post_boot-volcano_2_2_1 \
     init.kernel.post_boot-volcano_3_2_1 \
