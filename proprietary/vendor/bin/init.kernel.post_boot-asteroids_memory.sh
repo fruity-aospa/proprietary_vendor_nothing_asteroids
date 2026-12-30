@@ -128,6 +128,10 @@ function configure_read_ahead_kb_values() {
 		echo $ra_kb > /sys/block/mmcblk0rpmb/bdi/read_ahead_kb
 	fi
 	for dm in $dmpts; do
+		# AOSPA sets the final read-ahead for these queues.
+		case "$dm" in
+			/sys/block/dm-[0-9]/*|/sys/block/dm-[1-4][0-9]/*|/sys/block/sd[a-f]/*) continue ;;
+		esac
 		if [ `cat $(dirname $dm)/../removable` -eq 0 ]; then
 			echo $ra_kb > $dm
 		fi
